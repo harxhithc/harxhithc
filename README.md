@@ -53,14 +53,14 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark) and (max-width: 480px)"
-      srcset="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=8?layout=mobile"
+      srcset="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=9?layout=mobile"
     />
     <source
       media="(max-width: 480px)"
-      srcset="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=7?layout=mobile"
+      srcset="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=8?layout=mobile"
     />
     <img
-      src="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=7"
+      src="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=8"
       alt="Github Stats"
     />
   </picture>
