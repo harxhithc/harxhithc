@@ -29,7 +29,7 @@
   <a href="https://github.com/harxhithc/ghost32">
     <img src="https://img.shields.io/badge/Ghost32-4A4A4A?style=for-the-badge&logo=espressif&logoColor=white">
   </a>
-  <a href="https://github.com/buildprojecthq/cipher">
+  <a href="https://github.com/harxhithc/cipher">
     <img src="https://img.shields.io/badge/Cipher-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white">
   </a>
   <a href="https://github.com/harxhithc/flashcode">
