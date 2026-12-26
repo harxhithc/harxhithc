@@ -3,7 +3,7 @@
 
   <h3 align="center" style="border: none;" >I'm Harshith</h3>
   <br>
-  <p align="center" >Welcome to my corner of the code world! I'm a passionate developer always striving for simplicity, efficiency, and innovation.
+  <p align="center" >Turning curiosity into lean, working things — across code and hardware.
   </p>
 
 
