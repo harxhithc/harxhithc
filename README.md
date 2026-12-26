@@ -32,6 +32,9 @@
   <a href="https://github.com/buildprojecthq/cipher">
     <img src="https://img.shields.io/badge/Cipher-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white">
   </a>
+  <a href="https://github.com/harxhithc/flashcode">
+    <img src="https://img.shields.io/badge/FlashCode_IDE-18181B?style=for-the-badge&logo=lightning&logoColor=EAB308">
+  </a>
 </div>
 
 <h3 align="center" >Let’s Connect</h3>
@@ -39,7 +42,8 @@
 <div align="center">
   <a href="https://discord.com/users/harxhith"><img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  /></a>
   <a href="mailto:harxhithc@gmail.com" /><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo" /></a>
-  <a href="https://wa.me/916363492523"><img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="whatsapp logo"  /></a>
+  <a href="https://x.com/harxhithc"><img src="https://img.shields.io/static/v1?message=X&logo=x&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="x logo"  /></a>
+  <a href="https://www.reddit.com/user/harxhith"><img src="https://img.shields.io/static/v1?message=Reddit&logo=reddit&label=&color=FF4500&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="reddit logo"  /></a>
 
 </div>
 
@@ -49,14 +53,14 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark) and (max-width: 480px)"
-      srcset="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=5?layout=mobile"
+      srcset="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=6?layout=mobile"
     />
     <source
       media="(max-width: 480px)"
-      srcset="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=4?layout=mobile"
+      srcset="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=5?layout=mobile"
     />
     <img
-      src="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=4"
+      src="https://github-readme-stats-virid-eight-90.vercel.app/api/stats/?cache_buster=5"
       alt="Github Stats"
     />
   </picture>
